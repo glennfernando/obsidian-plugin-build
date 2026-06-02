@@ -1,0 +1,9 @@
+{
+	"id": "polymath-foundations",
+	"name": "Polymath Foundations",
+	"version": "1.0.0",
+	"minAppVersion": "1.7.2",
+	"description": "Build polymath foundations: cognitive leverage, optimization, smart elimination, skill and habit stacking, and offline pattern recognition.",
+	"author": "Gallery",
+	"isDesktopOnly": false
+}

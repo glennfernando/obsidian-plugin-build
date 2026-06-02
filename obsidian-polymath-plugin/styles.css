@@ -1,0 +1,111 @@
+.polymath-dashboard {
+	padding: 12px 16px;
+}
+
+.polymath-header h2 {
+	margin: 0 0 4px;
+	font-size: 1.25em;
+}
+
+.polymath-subtitle {
+	margin: 0 0 12px;
+	opacity: 0.75;
+	font-size: 0.9em;
+}
+
+.polymath-stats {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px 16px;
+	margin-bottom: 16px;
+	padding: 8px 12px;
+	border-radius: 8px;
+	background: var(--background-secondary);
+}
+
+.polymath-stat {
+	font-size: 0.85em;
+	font-variant-numeric: tabular-nums;
+}
+
+.polymath-pillar-grid {
+	display: flex;
+	flex-direction: column;
+	gap: 10px;
+}
+
+.polymath-pillar-card {
+	padding: 12px;
+	border: 1px solid var(--background-modifier-border);
+	border-radius: 8px;
+	background: var(--background-primary);
+}
+
+.polymath-pillar-card h3 {
+	margin: 4px 0 2px;
+	font-size: 1em;
+}
+
+.polymath-pillar-icon {
+	font-size: 1.25em;
+	margin-right: 4px;
+}
+
+.polymath-pillar-tagline {
+	margin: 0 0 6px;
+	font-size: 0.85em;
+	opacity: 0.8;
+}
+
+.polymath-pillar-count {
+	margin: 0 0 8px;
+	font-size: 0.75em;
+	opacity: 0.65;
+}
+
+.polymath-card-buttons {
+	display: flex;
+	gap: 8px;
+}
+
+.polymath-card-buttons button {
+	flex: 1;
+}
+
+.polymath-actions {
+	margin-top: 16px;
+	display: flex;
+	flex-direction: column;
+	gap: 8px;
+}
+
+.polymath-actions button {
+	width: 100%;
+}
+
+.polymath-modal blockquote.polymath-prompt {
+	margin: 8px 0 16px;
+	padding: 8px 12px;
+	border-left: 3px solid var(--interactive-accent);
+	background: var(--background-secondary);
+}
+
+.polymath-textarea {
+	width: 100%;
+	min-height: 80px;
+	resize: vertical;
+	font-family: inherit;
+}
+
+.polymath-modal-buttons {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px;
+	margin-top: 12px;
+}
+
+.polymath-drill-result {
+	margin-top: 12px;
+	padding-top: 12px;
+	border-top: 1px solid var(--background-modifier-border);
+}
